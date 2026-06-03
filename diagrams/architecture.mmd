@@ -1,0 +1,15 @@
+flowchart LR
+    User["Usuário"]
+    Shell["Main / Shell"]
+    Simulator["FileSystemSimulator"]
+    Journal["Journal"]
+    Image["filesystem.img"]
+    Log["journal.log"]
+    Model["Directory + VirtualFile"]
+
+    User -->|"digita comandos"| Shell
+    Shell -->|"chama métodos"| Simulator
+    Simulator -->|"atualiza"| Model
+    Simulator -->|"BEGIN / COMMIT"| Journal
+    Journal --> Log
+    Simulator -->|"serializa árvore"| Image

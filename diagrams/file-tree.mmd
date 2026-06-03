@@ -1,0 +1,11 @@
+flowchart TB
+    Root["/"]
+    Docs["docs/"]
+    Temp["temp/"]
+    A["a.txt"]
+    Copy["copia.txt"]
+
+    Root --> Docs
+    Root --> Temp
+    Docs --> A
+    Docs --> Copy

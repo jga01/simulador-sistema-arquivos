@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant User as Usuário
+    participant Main
+    participant FS as FileSystemSimulator
+    participant Journal
+    participant Image as filesystem.img
+
+    User->>Main: mkdir /docs
+    Main->>FS: createDirectory("/docs")
+    FS->>Journal: BEGIN CREATE_DIRECTORY /docs
+    FS->>FS: atualiza árvore de diretórios
+    FS->>Image: salva estado serializado
+    FS->>Journal: COMMIT CREATE_DIRECTORY /docs
+    FS-->>Main: sucesso
+    Main-->>User: Diretório criado.

@@ -1,0 +1,17 @@
+flowchart LR
+    Start["Comando"]
+    Parse["Interpretar"]
+    Validate["Validar"]
+    Begin["BEGIN"]
+    Apply["Aplicar"]
+    Save["Salvar imagem"]
+    Commit["COMMIT"]
+    Output["Resultado"]
+
+    Start --> Parse
+    Parse --> Validate
+    Validate --> Begin
+    Begin --> Apply
+    Apply --> Save
+    Save --> Commit
+    Commit --> Output

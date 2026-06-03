@@ -1,0 +1,12 @@
+flowchart LR
+    Main["Main<br/>shell interativo"]
+    Simulator["FileSystemSimulator<br/>operações do sistema"]
+    Directory["Directory<br/>subdiretórios e arquivos"]
+    VirtualFile["VirtualFile<br/>nome, conteúdo e datas"]
+    Journal["Journal<br/>BEGIN, COMMIT e ABORT"]
+
+    Main -->|"chama"| Simulator
+    Simulator -->|"mantém raiz"| Directory
+    Directory -->|"contém"| Directory
+    Directory -->|"contém"| VirtualFile
+    Simulator -->|"registra"| Journal
