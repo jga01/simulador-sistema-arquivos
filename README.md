@@ -2,6 +2,11 @@
 
 **Link do GitHub:** [https://github.com/jga01/simulador-sistema-arquivos](https://github.com/jga01/simulador-sistema-arquivos)
 
+## Integrantes
+
+- Tiago Goossen de Andrade - Matrícula: 2427793
+- Davi Miranda - Matrícula: 2410441
+
 ## Resumo
 
 Este projeto implementa um simulador de sistema de arquivos em Java. O objetivo é compreender, de forma prática, como arquivos e diretórios podem ser organizados dentro de uma estrutura hierárquica, além de demonstrar o uso de journaling para registrar operações de escrita e apoiar a integridade dos dados.
